@@ -353,7 +353,10 @@ textarea {
 
   .testomonial .quoteMark {
     margin-bottom: 16px;
-.clarity{
+  }
+}
+
+.clarity {
   display:flex;
   justify-content: space-between;
   flex-direction: row;
