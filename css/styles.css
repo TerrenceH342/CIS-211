@@ -259,7 +259,6 @@ textarea {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
-<<<<<<< HEAD
 
 /* Testimonial */
 .testomonial {
@@ -354,7 +353,6 @@ textarea {
 
   .testomonial .quoteMark {
     margin-bottom: 16px;
-=======
 .clarity{
   display:flex;
   justify-content: space-between;
@@ -412,7 +410,5 @@ textarea {
 @media (min-width: 1536px) {
   .container {
     max-width: 1360px;
-    
->>>>>>> upstream/class-collab
-  }
+    }
 }
