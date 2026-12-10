@@ -81,15 +81,9 @@ footer {
 }
 
 /* beginning of header and nav styles */
-header {
+header.site-header {
   background-color: #a8d3ff;
 }
-
-header.site-header {
-  background-color: #ffffff;
-  border-bottom: 1px solid #e5e7eb;
-}
-
 header.site-header .navbar {
   display: flex;
   flex-wrap: wrap;
@@ -97,18 +91,15 @@ header.site-header .navbar {
   justify-content: space-between;
   padding: 0.9rem 1rem;
 }
-
 header.site-header .logo .textLogo {
   margin: 0;
   font-size: 1.2rem;
   font-weight: 800;
 }
-
 header.site-header .logo .textLogo a {
   color: #111827;
   text-decoration: none;
 }
-
 header.site-header .nav-toggle {
   background: none;
   border: none;
@@ -118,7 +109,6 @@ header.site-header .nav-toggle {
   cursor: pointer;
   padding: 0.25rem 0.5rem;
 }
-
 header.site-header .nav-menu {
   display: none;
   width: 100%;
@@ -127,13 +117,11 @@ header.site-header .nav-menu {
   padding: 0.75rem 0 0;
   border-top: 1px solid #e5e7eb;
 }
-
 header.site-header .nav-menu.is-open {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
 }
-
 header.site-header .nav-menu a {
   color: #111827;
   text-decoration: none;
@@ -142,36 +130,30 @@ header.site-header .nav-menu a {
   align-items: center;
   gap: 0.35rem;
 }
-
 header.site-header .arrow {
   width: 1rem;
   height: 1rem;
   flex-shrink: 0;
 }
-
 header.site-header .logo a {
   text-decoration: none;
   color: var(--text);
 }
-
 header.site-header nav {
   display: flex;
   justify-content: space-between;
   /* Pushes nav to one side, logo to the other */
   padding: 0px 20px;
 }
-
 header.site-header nav ul {
   display: flex;
   flex-direction: row;
   list-style: none;
   gap: 20px;
 }
-
 header.site-header nav ul li {
   color: var(--text);
 }
-
 header.site-header nav ul li a {
   text-decoration: none;
   color: var(--text);
@@ -180,7 +162,6 @@ header.site-header nav ul li a {
   font-size: var(--font-size);
   font-family: var(--font-body);
 }
-
 header.site-header nav ul li a .arrow {
   gap: 0.35rem;
   text-decoration: none;

@@ -1,6 +1,5 @@
 <!doctype html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,15 +14,19 @@
     rel="stylesheet">
   <link href="./css/styles.css" rel="stylesheet" />
 </head>
-
 <body>
-  <header>
-    <nav>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
       <div class="logo">
-        <h3 class="textLogo"><a href="./index.html">Aetherfield</a> </h3>
-        <!-- <img src="./images/" alt="Logo" class="brandLogo"> -->
+        <h3 class="textLogo">
+          <a href="./index.html">Aetherfield</a>
+        </h3>
       </div>
-      <ul>
+      <button type="button" class="nav-toggle" aria-controls="primary-menu" aria-expanded="false"
+        aria-label="Toggle navigation menu">
+        +
+      </button>
+      <ul id="primary-menu" class="nav-menu">
         <li><a href="./product.html">Product</a></li>
         <li><a href="./journal.html">Journal</a></li>
         <li><a href="./about.html">About</a></li>
@@ -41,7 +44,6 @@
       </ul>
     </nav>
   </header>
-
   <main class="container">
     <section class="hero">
 
