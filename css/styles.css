@@ -39,9 +39,8 @@ h3 {
   line-height: 1.2;
   margin-bottom: 0.5em;
 }
-
 h1 {
-  font-size: 3rem;
+  font-size: 2.5rem;
 }
 
 p {
@@ -344,7 +343,11 @@ footer .footerLogo {
   display: block;
   margin: 0 auto;
 }
-
+/* about page hero*/
+.hero.about{
+  display:flex;
+  flex-direction: row;
+}
 /*Sustainability*/
 .container .sustainability {
   grid-row: 2;
