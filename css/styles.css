@@ -125,7 +125,7 @@ header.site-header .nav-menu.is-open {
 header.site-header .nav-menu a {
   color: #111827;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 300;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
