@@ -75,14 +75,12 @@ main .clarity {
   height: 678px;
 }
 
-header,
-footer {
-  padding: 1rem 0;
-}
-
 /* beginning of header and nav styles */
 header.site-header {
   background-color: #a8d3ff;
+}
+header.site-header.inner{
+  background-color: #fff;
 }
 header.site-header .navbar {
   display: flex;
