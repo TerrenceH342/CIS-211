@@ -98,7 +98,13 @@ header.site-header .navbar {
   padding: 0.9rem 1rem;
 }
 header.site-header .logo{
-  background:url("../images/Logo.png") no-repeat;
+  display: inline-block;
+  width: 122px;
+  height: 48px;
+  background-image: url("../images/Logo.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
 }
 header.site-header .logo .textLogo {
   margin: 0;
